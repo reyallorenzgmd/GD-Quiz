@@ -31,7 +31,7 @@ class $modify(GDQuizPauseLayer, PauseLayer) {
         menu->addChild(button);
 
         menu->setPosition({
-            winSize.width / 2 + 195.f,
+            winSize.width / 2 + 194.f,
             winSize.height - 35.f
         });
 
