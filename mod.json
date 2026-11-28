@@ -5,9 +5,9 @@
         "win": "2.2091",
         "android": "2.2091"
     },
-    "id": "yourusername.gd-quiz",
+    "id": "reyallorenzgmd.gd-quiz",
     "name": "GD-Quiz",
     "version": "v1.0.0",
-    "developer": "Your Name",
+    "developer": "LorenzGMD",
     "description": "A Geometry Dash quiz accessible from the pause menu."
 }
