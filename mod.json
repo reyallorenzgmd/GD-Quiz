@@ -1,0 +1,11 @@
+{
+    "geode": "vX.Y.Z",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "yourname.mini-arcade",
+    "name": "Mini Arcade",
+    "version": "v1.0.0",
+    "developer": "Your GitHub username",
+    "description": "A Geometry Dash quiz accessible from the pause menu."
+}
