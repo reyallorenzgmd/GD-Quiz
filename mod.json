@@ -7,7 +7,7 @@
     },
     "id": "reyallorenzgmd.gd-quiz",
     "name": "GD-Quiz",
-    "version": "v1.1.0",
+    "version": "v1.1.2",
     "developer": "LorenzGMD",
     "description": "A Geometry Dash quiz accessible from the pause menu."
 }
