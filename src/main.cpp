@@ -5,48 +5,44 @@
 using namespace geode::prelude;
 
 class $modify(GDQuizPauseLayer, PauseLayer) {
-    bool init(bool p0) {
-        if (!PauseLayer::init(p0)) {
-            return false;
-        }
+
+    void customSetup() {
+        // Create the original pause menu first
+        PauseLayer::customSetup();
 
         auto winSize = CCDirector::sharedDirector()->getWinSize();
 
-        auto buttonSprite = ButtonSprite::create(
-            "QUIZ",
-            45,
-            true,
-            "goldFont.fnt",
+        // Create the Quiz button
+        auto sprite = ButtonSprite::create(
+            "Quiz",
+            "bigFont.fnt",
             "GJ_button_01.png",
-            20.0f,
-            0.7f
+            0.6f
         );
 
         auto button = CCMenuItemSpriteExtra::create(
-            buttonSprite,
+            sprite,
             this,
             menu_selector(GDQuizPauseLayer::onGDQuiz)
         );
 
+        // Create a separate menu for our button
         auto menu = CCMenu::create();
         menu->addChild(button);
-        menu->setPosition({0, 0});
 
-        button->setPosition({
-            winSize.width / 2 + 90,
-            winSize.height - 35
+        menu->setPosition({
+            winSize.width / 2 + 90.f,
+            winSize.height - 35.f
         });
 
         this->addChild(menu, 100);
-
-        return true;
     }
 
     void onGDQuiz(CCObject*) {
         FLAlertLayer::create(
-            "GD Quiz",
-            "Welcome to GD Quiz! The quiz will start soon.",
-            "LET'S GO"
+            "GD-Quiz",
+            "Welcome to GD Quiz area! You may now start.",
+            "LET'S GO!"
         )->show();
     }
 };
