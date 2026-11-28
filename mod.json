@@ -1,11 +1,13 @@
+
 {
-    "geode": "v6.0.0",
+    "geode": "6.0.0",
     "gd": {
+        "win": "2.2091",
         "android": "2.2091"
     },
-    "id": "reyallorenzgmd.gd-quiz",
-    "name": "GD Quiz",
+    "id": "yourusername.gd-quiz",
+    "name": "GD-Quiz",
     "version": "v1.0.0",
-    "developer": "reyallorenzgmd",
+    "developer": "Your Name",
     "description": "A Geometry Dash quiz accessible from the pause menu."
 }
