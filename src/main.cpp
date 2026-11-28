@@ -45,8 +45,7 @@ class $modify(GDQuizPauseLayer, PauseLayer) {
             "LET'S GO!"
         )->show();
     }
-};
-
+}
 
 #include <Geode/Geode.hpp>
 
