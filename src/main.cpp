@@ -31,7 +31,7 @@ class $modify(GDQuizPauseLayer, PauseLayer) {
         menu->addChild(button);
 
         menu->setPosition({
-            winSize.width / 2 + 90.f,
+            winSize.width / 2 + 115.f,
             winSize.height - 35.f
         });
 
@@ -41,7 +41,7 @@ class $modify(GDQuizPauseLayer, PauseLayer) {
     void onGDQuiz(CCObject*) {
         FLAlertLayer::create(
             "GD-Quiz",
-            "Welcome to GD Quiz area! You may now start.",
+            "Welcome to GD Quiz! The quiz will start soon.",
             "LET'S GO!"
         )->show();
     }
