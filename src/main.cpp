@@ -4,7 +4,7 @@
 
 using namespace geode::prelude;
 
-class $modify(MiniArcadePauseLayer, PauseLayer) {
+class $modify(GDQuizPauseLayer, PauseLayer) {
     bool init(bool p0) {
         if (!PauseLayer::init(p0)) {
             return false;
@@ -12,7 +12,6 @@ class $modify(MiniArcadePauseLayer, PauseLayer) {
 
         auto winSize = CCDirector::sharedDirector()->getWinSize();
 
-        // Create the Mini Arcade button
         auto buttonSprite = ButtonSprite::create(
             "QUIZ",
             45,
@@ -26,15 +25,13 @@ class $modify(MiniArcadePauseLayer, PauseLayer) {
         auto button = CCMenuItemSpriteExtra::create(
             buttonSprite,
             this,
-            menu_selector(MiniArcadePauseLayer::onMiniArcade)
+            menu_selector(GDQuizPauseLayer::onGDQuiz)
         );
 
-        // Create a menu to hold the button
         auto menu = CCMenu::create();
         menu->addChild(button);
         menu->setPosition({0, 0});
 
-        // Temporary position beside the pause-menu title area
         button->setPosition({
             winSize.width / 2 + 90,
             winSize.height - 35
@@ -45,12 +42,11 @@ class $modify(MiniArcadePauseLayer, PauseLayer) {
         return true;
     }
 
-    void onMiniArcade(CCObject*) {
+    void onGDQuiz(CCObject*) {
         FLAlertLayer::create(
-            "Geometry Dash Quiz!",
-            "Welcome to the GD Quiz area! The quiz will start soon.",
-            "GOOD LUCK"
+            "GD Quiz",
+            "Welcome to GD Quiz! The quiz will start soon.",
+            "LET'S GO"
         )->show();
     }
 };
-
